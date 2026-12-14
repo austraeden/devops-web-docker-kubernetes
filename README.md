@@ -15,8 +15,6 @@ Implementación integral de un entorno de infraestructura sobre Oracle Linux 9, 
 • Orquestación: Kubernetes (kubectl), Minikube (driver Docker), Manifiestos YAML
 
 ## 🚀 Comandos Clave de Ejecución
-## 🚀 Comandos Clave de Ejecución
-
 ### 1. Construcción y prueba local en Docker
 ```bash
 docker build -t webcorporativa:v1 .

@@ -40,8 +40,4 @@ kubectl get pods --show-labels
 
 • Imagen Publicada en Docker Hub
 
-<<<<<<< Updated upstream
 • Clúster Kubernetes con 2 Réplicas Activas
-=======
-• Clúster Kubernetes con 2 Réplicas Activas
->>>>>>> Stashed changes

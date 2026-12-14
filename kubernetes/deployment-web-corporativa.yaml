@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: web-corporativa-deployment
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: web-corporativa
+  template:
+    metadata:
+      labels:
+        app: web-corporativa
+        ambiente: produccion
+    spec:
+      containers:
+      - name: web-corporativa-container
+        image: oedeno/webcorporativa:v1
+        ports:
+        - containerPort: 80

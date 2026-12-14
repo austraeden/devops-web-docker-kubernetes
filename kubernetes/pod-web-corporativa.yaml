@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: web-corporativa
+  labels:
+    app: web-corporativa
+    ambiente: produccion
+spec:
+  containers:
+  - name: web-corporativa-container
+    image: oedeno/webcorporativa:v1
+    ports:
+    - containerPort: 80

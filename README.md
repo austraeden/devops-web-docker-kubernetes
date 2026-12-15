@@ -1,5 +1,3 @@
-# devops-web-docker-kubernetes
-
 ## 🐳 Despliegue y Orquestación de Sitio Web con Docker y Kubernetes 
 Implementación integral de un entorno de infraestructura sobre Oracle Linux 9, contenedorización optimizada de una aplicación web corporativa mediante Docker, publicación de imagen en Docker Hub y orquestación de alta disponibilidad con Kubernetes (Minikube).
 
